@@ -1,4 +1,4 @@
-public class Participante {
+public class Participante implements Atacar{
   private Integer id;
   private String nombre;
 
@@ -24,4 +24,8 @@ public class Participante {
     this.nombre = nombre;
   }
 
+  @Override
+  public void atacar() {
+    System.out.println("esta al ataque");
+  }
 }

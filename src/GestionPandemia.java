@@ -57,10 +57,21 @@ public class GestionPandemia {
     }
   }
 
-  public void listar() {
+  public void listar1() {
     for (Map.Entry<Integer, Participante> entry : this.mapa.entrySet()) {
       System.out.println(entry.getKey() + "," + entry.getValue());
     }
+  }
+
+  public String listar(){
+    StringBuilder sb=new StringBuilder();
+    for(Map.Entry<Integer,Participante> entry:this.mapa.entrySet()){
+      sb.append(entry.getValue().getId()).append(" , ");
+      sb.append(entry.getValue().getNombre()).append(" , ");
+
+    }
+    String respuesta=sb.toString();
+    return respuesta;
   }
 
   public int contarParticipantesPorTipoInfectado() {
